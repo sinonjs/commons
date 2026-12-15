@@ -78,4 +78,4 @@ jobs:
             - name: npm test
               run: |
                   npm test
-                  npm test --disable-proto=throw
+                  npm test -- --disable-proto=throw
